@@ -20,7 +20,7 @@ first-time internet users, with a low-bandwidth mode.
 - **PySanAntonio** (2026): a talk on "AI slop"
 
 ## Currently
-- Off the keyboard: strength training, jiu jitsu and texas parks o/
+- Off the keyboard: texas parks o/
 
 ## Tools
 
