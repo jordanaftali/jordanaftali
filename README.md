@@ -1,7 +1,6 @@
 # Hi, I'm Jordana Naftali
 
 **Design Engineer · Content Engineering · DevEx**
-Austin, Texas
 
 ## Tools
 
