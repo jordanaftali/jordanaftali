@@ -1,31 +1,20 @@
 # Hi, I'm Jordana Naftali
 
 **Design Engineer · Content Engineering · DevEx**
-Austin, Texas · originally from Brazil yaay
+Austin, Texas
 
 ## Projects
 
-**[Gym Staff Agents](https://github.com/jordanaftali/gym-staff-agents)**
-A coordinator and four AI helper agents that run a gym's daily tasks. Refunds,
-bookings and orders wait for a human to approve them. Python, Claude, tested offline.
-[Try the live demo](https://jordanaftali.github.io/gym-staff-agents)
-
-**[Digital Literacy](https://github.com/jordanaftali/digital-literacy)**
-A tutorial builder that helps educators create step-by-step guides for
-first-time internet users, with a low-bandwidth mode.
+- **[Gym Staff Agents](https://github.com/jordanaftali/gym-staff-agents)**: AI helper agents for a gym's daily tasks, with human approval. [Live demo](https://jordanaftali.github.io/gym-staff-agents)
+- **[Digital Literacy](https://github.com/jordanaftali/digital-literacy)**: step-by-step guides for first-time internet users.
 
 ## Community
 
-- Former organizer at **PUG-SE**, the Python User Group of Sergipe, Brazil, where my Python journey started
-- **PySanAntonio** (2026): a talk on "AI slop"
-
-## Currently
-- Off the keyboard: texas parks o/
+- Former organizer, **PUG-SE** (Python User Group of Sergipe, Brazil)
+- Speaker, **PySanAntonio** 2026
 
 ## Tools
 
 Python · Django · Claude · Grafana · Git · Design systems · Technical writing
-
-## Find me
 
 [LinkedIn](https://www.linkedin.com/in/jordananlima/)
